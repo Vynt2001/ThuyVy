@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-brand-primary: #0b63b8;
+  --color-brand-dark: #084b8c;
+  --color-brand-accent: #c92a2a;
+  --color-brand-bg: #f6f8fb;
+}
+
+html {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f6f8fb;
+  color: #1e293b;
+  overflow-x: hidden;
+}
